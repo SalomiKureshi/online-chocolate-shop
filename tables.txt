@@ -1,0 +1,7 @@
+Tables_in_chocotales
+chocotales_admin_registrations
+chocotales_category
+chocotales_orders
+chocotales_orders_detail
+chocotales_product
+chocotales_users_registrations

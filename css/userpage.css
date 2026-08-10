@@ -1,0 +1,81 @@
+.hero-image {
+	background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("../uploads/logo4.png");
+	height: 250px;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	position: relative; 
+}
+.hero-text {
+	text-align: center;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+}
+.hero-image2 {
+	background-image:  url("../uploads/chocolate.png");
+	height: 400px;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	position: relative; 
+}
+.hero-main {
+    background-image: linear-gradient(rgba(45, 23, 17, 0.6), rgba(45, 23, 17, 0.8)), url('../uploads/pic1.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 120px 0;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    border-radius: 15px !important;
+    position: relative;
+    overflow: hidden;
+}
+.hero-main::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    left: -50px;
+    width: 200px;
+    height: 200px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    filter: blur(40px);
+}
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+.hero-content h1 {
+    font-size: 3.5rem;
+    letter-spacing: -1px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+}
+.hero-content p.lead {
+    font-size: 1.25rem;
+    max-width: 700px;
+    margin: 0 auto;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+.owl-nav button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(174, 110, 88, 0.9) !important;
+    color: #fff !important;
+    border-radius: 50% !important;
+    width: 45px;
+    height: 45px;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: all 0.2s ease-in-out;
+}
+.owl-nav button.owl-prev { left: -15px; }
+.owl-nav button.owl-next { right: -15px; }
+.owl-nav button:hover { background: rgba(174, 110, 88, 1) !important; transform: translateY(-50%) scale(1.1); }
+
